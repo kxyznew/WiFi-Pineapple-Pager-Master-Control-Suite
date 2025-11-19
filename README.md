@@ -77,9 +77,5 @@ bash
 # Start the control suite
 python3 pineapple_pager_control.py
 
-# Expected output:
-# ======================================================================
-# WI-FI PINEAPPLE PAGER MASTER CONTROL SUITE
-# Hak5's Ultimate Tri-Band Penetration Testing Platform  
-# ======================================================================
+
 The system provides complete control over Hak5's most advanced penetration testing platform, combining tri-band WiFi attacks with autonomous operation and modular expansion capabilities! 🍍📡
